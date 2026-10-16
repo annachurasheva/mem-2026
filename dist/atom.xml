@@ -3,7 +3,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mem-2026.sourcecraft.site/</id>
     <title>Мемориал Корпечь, Крым</title>
-    <updated>2026-10-15T23:41:01.516Z</updated>
+    <updated>2026-10-16T01:50:04.490Z</updated>
     <generator>Astro-Theme-Retypeset with Feed for Node.js</generator>
     <author>
         <name>Anna Churasheva</name>
@@ -67,8 +67,8 @@
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2026-10-02T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -223,8 +223,8 @@ https://ru.wikipedia.org/wiki/302-%D1%8F*%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2026-10-02T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -290,8 +290,8 @@ https://ru.wikipedia.org/wiki/302-%D1%8F*%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2026-10-02T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -359,8 +359,8 @@ https://ru.wikipedia.org/wiki/302-%D1%8F*%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2026-10-02T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -397,8 +397,8 @@ https://ru.wikipedia.org/wiki/302-%D1%8F*%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2026-10-02T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -498,8 +498,8 @@ C 6 февраля 1943 года в составе Южного фронта 2-�
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="армия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="армия" term="армия"/>
         <published>2026-10-01T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -549,8 +549,8 @@ https://pamyat-naroda.ru/warunit/id364/]]></content>
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="бригада морской пехоты"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="бригада морской пехоты" term="бригада морской пехоты"/>
         <published>2026-10-01T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -658,8 +658,8 @@ https://pamyat-naroda.ru/warunit/id364/]]></content>
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="Крым Фронт"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="Крым Фронт" term="Крым Фронт"/>
         <published>2026-10-01T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -751,8 +751,8 @@ https://pamyat-naroda.ru/warunit/id364/]]></content>
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2025-02-07T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -781,7 +781,7 @@ https://pamyat-naroda.ru/warunit/id364/]]></content>
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Помним гордимся"/>
+        <category label="Помним гордимся" term="Помним гордимся"/>
         <published>2022-05-08T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -849,8 +849,8 @@ https://pamyat-naroda.ru/warunit/id364/]]></content>
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2021-11-05T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -915,10 +915,10 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Крым"/>
-        <category label="Великая Отечественная война"/>
-        <category label="Сборник"/>
-        <category label="РГБ"/>
+        <category label="Крым" term="Крым"/>
+        <category label="Великая Отечественная война" term="Великая Отечественная война"/>
+        <category label="Сборник" term="Сборник"/>
+        <category label="РГБ" term="РГБ"/>
         <published>2020-10-14T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -935,8 +935,8 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Помним гордимся"/>
-        <category label="Вахта памяти"/>
+        <category label="Помним гордимся" term="Помним гордимся"/>
+        <category label="Вахта памяти" term="Вахта памяти"/>
         <published>2020-06-29T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -957,7 +957,7 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Помним гордимся"/>
+        <category label="Помним гордимся" term="Помним гордимся"/>
         <published>2017-06-01T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -976,7 +976,7 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Помним гордимся"/>
+        <category label="Помним гордимся" term="Помним гордимся"/>
         <published>2017-05-25T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1008,7 +1008,7 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Помним гордимся"/>
+        <category label="Помним гордимся" term="Помним гордимся"/>
         <published>2017-05-25T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1032,7 +1032,7 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Помним гордимся"/>
+        <category label="Помним гордимся" term="Помним гордимся"/>
         <published>2017-05-17T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1065,8 +1065,8 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="ak-monay"/>
-        <category label="sevastopol-ru-necropol"/>
+        <category label="ak-monay" term="ak-monay"/>
+        <category label="sevastopol-ru-necropol" term="sevastopol-ru-necropol"/>
         <published>2017-05-04T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1141,8 +1141,8 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2016-02-13T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1192,8 +1192,8 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2016-02-13T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1231,7 +1231,7 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
         <published>2016-02-13T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1277,8 +1277,8 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="дивизия"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="дивизия" term="дивизия"/>
         <published>2011-08-17T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1323,8 +1323,8 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="Войсковые соединения"/>
-        <category label="Помним гордимся"/>
+        <category label="Войсковые соединения" term="Войсковые соединения"/>
+        <category label="Помним гордимся" term="Помним гордимся"/>
         <published>2011-08-17T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1344,8 +1344,8 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="ak-monay"/>
-        <category label="sevastopol-ru-necropol"/>
+        <category label="ak-monay" term="ak-monay"/>
+        <category label="sevastopol-ru-necropol" term="sevastopol-ru-necropol"/>
         <published>2011-07-04T00:00:00.000Z</published>
     </entry>
     <entry>
@@ -1373,8 +1373,8 @@ FB Я 91/1018, FB Я 91/1019, FB ВО 788/15
             <name>Anna Churasheva</name>
             <uri>https://mem-2026.sourcecraft.site/</uri>
         </author>
-        <category label="ak-monay"/>
-        <category label="sevastopol-ru-necropol"/>
+        <category label="ak-monay" term="ak-monay"/>
+        <category label="sevastopol-ru-necropol" term="sevastopol-ru-necropol"/>
         <published>2010-07-21T00:00:00.000Z</published>
     </entry>
 </feed>
